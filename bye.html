@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Bas itna hi aata hai</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(160deg, #ffeef8 0%, #fff0f5 25%, #fff5e6 50%, #fef9e7 75%, #fdf2f8 100%);
+      color: #8b5a7a;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    .floating {
+      position: absolute;
+      font-size: 1.5rem;
+      opacity: 0.5;
+      animation: float 6s ease-in-out infinite;
+      pointer-events: none;
+    }
+    .floating:nth-child(1) { top: 10%; left: 8%; animation-delay: 0s; }
+    .floating:nth-child(2) { top: 15%; right: 12%; animation-delay: 1s; }
+    .floating:nth-child(3) { top: 60%; left: 5%; animation-delay: 2s; }
+    .floating:nth-child(4) { top: 70%; right: 8%; animation-delay: 0.5s; }
+    .floating:nth-child(5) { top: 25%; right: 25%; animation-delay: 3s; }
+    .floating:nth-child(6) { top: 80%; left: 20%; animation-delay: 1.5s; }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+    .card {
+      text-align: center;
+      padding: 3rem;
+      background: rgba(255, 255, 255, 0.7);
+      border-radius: 24px;
+      border: 2px solid rgba(255, 182, 193, 0.5);
+      box-shadow: 0 12px 40px rgba(255, 105, 180, 0.15);
+      position: relative;
+      z-index: 1;
+    }
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 500;
+      margin-bottom: 1rem;
+      color: #b76e79;
+      line-height: 1.4;
+    }
+    .bye-photo {
+      width: 100%;
+      max-width: 280px;
+      height: auto;
+      border-radius: 16px;
+      border: 3px solid rgba(255, 182, 193, 0.6);
+      box-shadow: 0 8px 24px rgba(255, 105, 180, 0.2);
+      margin-bottom: 1.5rem;
+      object-fit: cover;
+    }
+    .character {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .girl-wrap {
+      position: relative;
+      display: inline-block;
+    }
+    .girl-wrap .glasses {
+      position: absolute;
+      top: -8px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 2.2rem;
+      z-index: 1;
+    }
+    .girl-wrap .girl {
+      font-size: 6rem;
+      display: block;
+      line-height: 1;
+    }
+    .wave {
+      font-size: 5rem;
+      animation: wave 1s ease-in-out infinite;
+      transform-origin: 70% 70%;
+    }
+    @keyframes wave {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(20deg); }
+      75% { transform: rotate(-10deg); }
+    }
+    .bye-text {
+      font-size: 1.4rem;
+      color: #b76e79;
+      margin-bottom: 1.5rem;
+    }
+    .links { margin-top: 1.5rem; display: flex; gap: 0.75rem; flex-wrap: wrap; justify-content: center; }
+    .back-link {
+      display: inline-block;
+      padding: 0.6rem 1.2rem;
+      color: #b76e79;
+      text-decoration: none;
+      border: 2px solid #ffb6c1;
+      border-radius: 50px;
+      font-size: 0.95rem;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .back-link:hover { background: #ffb6c1; color: #fff; transform: translateY(-2px); }
+  </style>
+</head>
+<body>
+  <span class="floating">🦋</span>
+  <span class="floating">🌻</span>
+  <span class="floating">❤️</span>
+  <span class="floating">💕</span>
+  <span class="floating">🌸</span>
+  <span class="floating">😊</span>
+  <div class="card">
+    <h1>Bas itna hi aata hai</h1>
+    <img src="bye-photo.png" alt="Bye bye!" class="bye-photo">
+    <p class="bye-text">Bye Bye! Take care! See you soon 💕🌸</p>
+    <div class="links">
+      <a href="gift2.html" class="back-link">← Back to gifts 🌸</a>
+      <a href="index.html" class="back-link">← Start over</a>
+    </div>
+  </div>
+</body>
+</html>
